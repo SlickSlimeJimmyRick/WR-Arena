@@ -1,3 +1,13 @@
+
+# 🤖 WR Arena
+
+![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python)
+![License](https://img.shields.io/github/license/YourUsername/WR-Arena)
+![Version](https://img.shields.io/github/v/release/YourUsername/WR-Arena)
+![Status](https://img.shields.io/badge/Status-Active%20Development-green)
+
+A turn-based Discord PvP game inspired by **War Robots**.
+
 # 🤖 WR Arena
 
 A turn-based Discord PvP game inspired by **War Robots**.
