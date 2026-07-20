@@ -49,37 +49,6 @@ These features are planned for future updates:
 * 🎁 Daily rewards
 * 🛒 In-game shop
 
----
-
-# Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/YourUsername/wr-arena.git
-cd wr-arena
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Create a `.env` file:
-
-```env
-DISCORD_TOKEN=YOUR_BOT_TOKEN
-```
-
-Run the bot:
-
-```bash
-python bot.py
-```
-
----
-
 # Gameplay
 
 ### Build Your Hangar
